@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:title="@string/action_search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="collapseActionView|ifRoom" />
+
+    <item
+        android:id="@+id/action_add"
+        android:icon="@drawable/ic_add"
+        android:title="@string/action_add"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_toggle_view"
+        android:icon="@drawable/ic_view_grid"
+        android:title="@string/action_toggle_view"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="@string/action_sort"
+        app:showAsAction="never">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/sort_name_asc"
+                    android:checked="true"
+                    android:title="@string/sort_name_asc" />
+                <item
+                    android:id="@+id/sort_name_desc"
+                    android:title="@string/sort_name_desc" />
+                <item
+                    android:id="@+id/sort_price_asc"
+                    android:title="@string/sort_price_asc" />
+                <item
+                    android:id="@+id/sort_price_desc"
+                    android:title="@string/sort_price_desc" />
+            </group>
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/action_filter_favorites"
+        android:checkable="true"
+        android:title="@string/action_filter_favorites"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/menu_settings"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:icon="@drawable/ic_info"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+</menu>

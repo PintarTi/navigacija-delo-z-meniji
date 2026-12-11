@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">TechHub - Tehnološki Katalog</string>
+    <string name="app_subtitle">Zbirka in pregled najnovejše tehnološke opreme</string>
+
+    <!-- Navigation Drawer -->
+    <string name="drawer_header_title">TechHub Portal</string>
+    <string name="drawer_header_subtitle">Katalog naprav in opreme</string>
+    <string name="menu_home">Domov</string>
+    <string name="category_phones">Pametni telefoni</string>
+    <string name="category_laptops">Prenosni računalniki</string>
+    <string name="category_watches">Pametne ure &amp; Dodatki</string>
+    <string name="category_all">Vsi izdelki</string>
+    <string name="menu_favorites">Priljubljeno</string>
+    <string name="menu_settings">Nastavitve</string>
+    <string name="menu_share_app">Deli aplikacijo</string>
+    <string name="menu_about">O aplikaciji</string>
+    <string name="menu_section_app">Aplikacija</string>
+
+    <!-- Main Screen & Sections -->
+    <string name="carousel_title">Izpostavljene tehnologije</string>
+    <string name="empty_category">V tej kategoriji trenutno ni elementov.</string>
+    <string name="empty_favorites">Nimate še nobenega priljubljenega elementa.</string>
+
+    <!-- Options Menu -->
+    <string name="action_search">Išči...</string>
+    <string name="action_add">Dodaj element</string>
+    <string name="action_toggle_view">Preklopi prikaz (Seznam / Mreža)</string>
+    <string name="action_sort">Razvrščanje</string>
+    <string name="sort_name_asc">Naslov (A -> Z)</string>
+    <string name="sort_name_desc">Naslov (Z -> A)</string>
+    <string name="sort_price_asc">Cena (Najnižja prvo)</string>
+    <string name="sort_price_desc">Cena (Najvišja prvo)</string>
+    <string name="action_filter_favorites">Prikaži samo priljubljene</string>
+    <string name="action_filter_all">Prikaži vse izdelke</string>
+
+    <!-- Context Menu -->
+    <string name="context_edit">Uredi</string>
+    <string name="context_share">Deli</string>
+    <string name="context_delete">Izbriši</string>
+    <string name="context_favorite">Priljubljeno</string>
+    <string name="context_unfavorite">Odstrani iz priljubljenih</string>
+    <string name="context_copy">Kopiraj</string>
+
+    <!-- Dialogs & Toasts -->
+    <string name="dialog_delete_title">Potrditev izbrisa</string>
+    <string name="dialog_delete_message">Ali ste prepričani, da želite izbrisati izbrani element \'%1$s\'?</string>
+    <string name="dialog_delete_confirm">Izbriši</string>
+    <string name="dialog_delete_cancel">Prekliči</string>
+    <string name="toast_item_deleted">Element je bil uspešno izbrisan.</string>
+    <string name="toast_item_saved">Element je bil uspešno shranjen.</string>
+    <string name="toast_item_copied">Besedilo kopirano v odložišče.</string>
+    <string name="toast_fav_added">Dodano med priljubljene.</string>
+    <string name="toast_fav_removed">Odstranjeno iz priljubljenih.</string>
+    <string name="toast_share_app">Deljenje aplikacije TechHub...</string>
+    <string name="share_item_subject">Tehnološki izdelek: %1$s</string>
+
+    <!-- Form Activity -->
+    <string name="form_title_add">Dodaj nov tehnološki element</string>
+    <string name="form_title_edit">Uredi element</string>
+    <string name="form_label_title">Naziv elementa</string>
+    <string name="form_label_category">Kategorija</string>
+    <string name="form_label_short_desc">Kratek opis</string>
+    <string name="form_label_long_desc">Podroben opis in specifikacije</string>
+    <string name="form_label_price">Cena (€)</string>
+    <string name="form_label_featured">Prikaži v vrtiljaku (Izpostavljeno)</string>
+    <string name="form_btn_save">Shrani element</string>
+    <string name="form_btn_cancel">Prekliči</string>
+    <string name="form_err_title_required">Naziv je obvezen!</string>
+    <string name="form_err_short_desc_required">Kratek opis je obvezen!</string>
+    <string name="form_err_long_desc_required">Podroben opis je obvezen!</string>
+    <string name="form_err_price_invalid">Vnesite veljavno ceno!</string>
+
+    <!-- Detail Activity -->
+    <string name="detail_title">Podrobnosti izdelka</string>
+    <string name="detail_specs_title">Tehnične specifikacije</string>
+    <string name="detail_price_format">Cena: %1$.2f €</string>
+
+    <!-- Settings Activity -->
+    <string name="settings_title">Nastavitve</string>
+    <string name="settings_dark_mode">Temni način (Dark Mode)</string>
+    <string name="settings_view_mode">Privzeti način prikaza</string>
+    <string name="settings_view_list">Seznam (List)</string>
+    <string name="settings_view_grid">Mreža (Grid)</string>
+    <string name="settings_sort_order">Privzeto razvrščanje</string>
+
+    <!-- About Screen -->
+    <string name="about_title">O aplikaciji</string>
+    <string name="about_version">Različica: 1.0.0</string>
+    <string name="about_author">Avtor: Študent (Naloga 8 - Navigacija in Meniji)</string>
+    <string name="about_description">Aplikacija TechHub omogoča navigacijo po tehnoloških kategorijah (pametni telefoni, prenosniki, pametne ure in dodatki), upravljanje seznama/mreže izdelkov, iskanje, razvrščanje, priljubljene elemente ter popolno hrambo podatkov.</string>
+    <string name="btn_close">Zapri</string>
+</resources>
